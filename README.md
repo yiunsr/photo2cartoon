@@ -1,9 +1,11 @@
+
+
 # Read
 
 
 
 ### Internal Library And License  ###
-* imagetracerjs(https://github.com/jankovicsandras/imagetracerjs) :  The Unlicense / PUBLIC DOMAIN
+* imagetracerjs(https://github.com/jankovicsandras/imagetracerjs) :  Public Domain
 * color-thief(https://github.com/lokesh/color-thief) : MIT License
 * mjolnic-bootstrap-colorpicker(https://github.com/mjolnic/bootstrap-colorpicker.git) : apache licenses
 * CannyJS(https://github.com/yuta1984/CannyJS) : 
